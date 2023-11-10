@@ -7,9 +7,14 @@ This wiki will serve as the main source of information for Fright's Delight. Her
 - V1.1.0 Food Feasts
     - Config
 - V1.2.0 More Food Items
+- V1.3.0 Mystery Update
 
-Future Integrations:
+**Planned Versions** (in order of priority)
+- Fabric - Minecraft 1.19.2
+- NeoForge/Forge - Minecraft 1.20-1.20.1
+- NeoForge/Forge - Minecraft 1.19.2
 
+**Future Integrations**
 - Eating Animations
 
 ## Items
