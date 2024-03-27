@@ -1,4 +1,4 @@
-If the item has a “*” this means it is a tag that accepts multiple items, see [Legend]().
+If the item has a “*” this means it is a tag that accepts multiple items, see [Legend](https://github.com/ChefMooon/frights-delight/wiki/Recipes#recipe-legend).
 
 Recipe Format: Inputs (Workstation - Tool/Container) → Outputs
 
