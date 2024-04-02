@@ -3,6 +3,7 @@
 ### Added:
 
 - Now compatible with [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)
+    - Farmers Delight Refabricated V2.0.10 and above
 - zh_cn translation (Qui_Shui)
 - Mod Compatibility
     - Dehydration: hydrating_drinks, hydrating_stew
