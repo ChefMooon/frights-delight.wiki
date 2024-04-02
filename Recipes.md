@@ -11,7 +11,7 @@ Recipe Format: Inputs (Workstation - Tool/Container) → Outputs
 - Web on a Stick
     - 2x Cobweb (Cooking Pot - Stick) → 1x Web on a Stick
 - Monster Mash
-    - 1x Rotten Flesh, 1x Phantom Membrane, 1x Spider Eye, 1x Bowl (Container) (Cooking Pot - Bowl) → 1x Monster Mash
+    - 1x Rotten Flesh, 1x Phantom Membrane, 2x Spider Eye, 1x Bowl (Container) (Cooking Pot - Bowl) → 1x Monster Mash
 - Pasta With Slimeballs
     - 2x Slimeball, 1x Raw Pasta (Cooking Pot - Bowl) → 1x Pasta With Slimeballs
 - Rotten Flesh Soup
