@@ -14,6 +14,8 @@
 - Punchbowls
     - Drinks can now be added back
     - Stack size 1(same as feast’s)
+- Monster Mash recipe: added spider eye to make it different from Undead Kebab
+    - 1x Rotten Flesh, 1x Phantom Membrane, 2x Spider Eye, 1x Bowl (Container) (Cooking Pot - Bowl) → 1x Monster Mash
 
 ### Fixed:
 
