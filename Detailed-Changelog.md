@@ -1,3 +1,14 @@
+## V1.0.3
+
+### Added:
+
+- Russian translation added (Tkhakiro)
+
+### Fixed:
+
+- Slime, Spider Eye, and Rotten Flesh soup recipe tags fixed
+
+
 ## V1.0.2
 
 ### Added:
