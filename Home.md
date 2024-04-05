@@ -24,8 +24,17 @@ Current Features can be found [here](https://github.com/ChefMooon/frights-deligh
 **Planned**
 - Eating Animations
 
-### Links
-Thank you Farmer's Delight Developers and Community!
+**Translation**
 
-[Farmer's Delight Fabric](https://modrinth.com/mod/farmers-delight-fabric)<br>
+| Language                | Status  | Version  | Credit            |
+| ----------------------- | ------- | -------- | ----------------- |
+| Chinese(Simplified)     | Done    | 1.0.2    | Qiu_Shui          |
+| Russian                 | Partial | 1.0.3    | Tkhakiro          |
+
+### Links
+
+[Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)<br>
+[[Deprecated]Farmer's Delight Fabric](https://modrinth.com/mod/farmers-delight-fabric)<br>
 [Original Forge Farmer's Delight](https://modrinth.com/mod/farmers-delight)
+
+Thank you Farmer's Delight Developers and Community!

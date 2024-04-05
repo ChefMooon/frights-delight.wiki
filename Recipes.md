@@ -74,7 +74,7 @@ Punch Bowl Crafting Pattern*
 x = x Punch
 ```
 
-### Recipe Legend
+### Recipe Legend (tags me be out of date)
 
 Sugar → c:tea_ingredients_sweet_weak
 
