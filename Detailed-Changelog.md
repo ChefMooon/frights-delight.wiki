@@ -1,3 +1,9 @@
+## V1.0.4
+
+### Fixed:
+
+- Slime-Apple not finishing in cooking pot (Only [Deprecated] Farmer’s Delight Fabric)
+
 ## V1.0.3
 
 ### Added:
