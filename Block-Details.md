@@ -32,5 +32,4 @@ This block gives off a redstone signal that can be interpreted by a redstone co
 
 **Minor Mechanics**
 
-- While consuming drinks made from mobs you may hear their cries
 - Slime-Apple Punch gives of toxic particles

@@ -1,5 +1,5 @@
 ### Items
-( [Recipe's](https://github.com/ChefMooon/frights-delight/wiki/Recipes) )
+( [Details](https://github.com/ChefMooon/frights-delight/wiki/Item-Details) | [Recipe's](https://github.com/ChefMooon/frights-delight/wiki/Recipes) )
 
 **Ingredients**
 - Soul Berry
