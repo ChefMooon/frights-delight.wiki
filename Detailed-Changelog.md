@@ -51,31 +51,9 @@ A Forge version will be released with this update.
     - Wither Berry bush will only display smoke if required brightness is met, previously only used the growthCondition
 - Effects, Effect durations, and the chance to be applied have been adjusted on most items. Now following a set of rules, detailed changes [here](https://github.com/ChefMooon/frights-delight/wiki/Item-Details).
 
-### Depecrated
-
-- 
-
-### Removed
-
-- 
-
 ### Fixed
 
-- 
-- Slime soup Comfort duration matches other soup
 - Cookies now consumed “fast” same as other cookies
-- Soul/Wither Berry Punch Effect Duration 30s -> 3min
-
-### Security
-
-- 
-
-
-
-
-### Notes
-
-- 
 
 ## V1.0.4
 
