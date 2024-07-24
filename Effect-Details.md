@@ -50,7 +50,7 @@ Your mind may play tricks on you... Monsters can be heard near and far.(subtitle
 <summary>Technical Info</summary>
 
 **Main Ingredient:** Spider Eye   
-**Overlay:** No  
+**Overlay:** Yes  
 
 - Harmful Effect
 - Chance to have a “mob_sound” be made close, medium, or far distance
@@ -71,7 +71,7 @@ You feel a spectral presence nearby, you may feel a chill if they pass through y
 <summary>Technical Info</summary>
 
 **Main Ingredient:** Ghast Tear   
-**Overlay:** No  
+**Overlay:** Yes  
 
 - Harmful Effect
 - At effect start subtitle is shown

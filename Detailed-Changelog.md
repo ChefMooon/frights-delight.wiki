@@ -1,6 +1,6 @@
 ## V1.1.0
 
-This is a preview of upcoming changes, the changes are not final and may change for release.
+This is a preview of upcoming changes, the changes are not final and may changed for release.
 
 This version features a file restructure to match more closely to the Original Farmer’s Delight and is rewritten using Parchment mappings to allow for better multi-platform compatibility. 
 
@@ -9,7 +9,20 @@ A Forge version will be released with this update.
 ### Added
 
 - Soul Berry Bush Natural Spawning
+    - Spawning on Soul Sand/Soil they are rare, but best found in Soul Sand Valley’s
+    - Spawning chance, whitelisted/allowed and blacklisted/denied biomes can also be configured(details here)
+    - Fabric
+        - chance configuration: data/frightsdelight/worldgen/placed_feature
+        - see: data/frightsdelight/tags/worldgen/biome
+        - whitelist: #minecraft:is_nether
+        - blacklist: #minecraft:is_overworld
+    - Forge
+        - chance configuration: data/frightsdelight/worldgen/placed_feature
+        - see: data/frightsdelight/forge/biome_modifier
+        - allowed_biomes: #minecraft:is_nether
+        - denied_biomes: #minecraft:is_overworld
 - Configuration
+- Implemented Presence Footsteps Support with Built-in Resource Pack (must be enabled)
 - Food items now compostable
 - Villager and Wandering Trader Trades
 - Recipe Viewer Integrations
@@ -40,10 +53,11 @@ A Forge version will be released with this update.
     - overlays are meant to give priority to FD overlays
         - Undead Hunger
         - Fortified Mind
-        - Slime Walk
+        - Slimed
         - Cobwebbed
         - Infected
-    - Slime Walk
+        - Hysteria
+    - Slimed
         - New custom subtitle
 - Soul and Wither Berry Bush
     - Using Bone Meal the bush can grow without required light level and growCondition
