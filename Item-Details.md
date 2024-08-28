@@ -15,16 +15,32 @@ Each food item has the chance to apply at least 1 negative Effect. The chance to
 
 **Duration**
 - Base duration is Brief(30s)
-- 1 Negative Ingredient increase duration by 1
-- Crafting/Cooking reduces duration by 1
+- 1 Negative Ingredient increase duration
+- Crafting/Cooking reduces duration
 
 **Exceptions**
 - Drinks
-    - Positive effects duration increased
-    - Negative effects duration decreased
+    - Positive effects duration/chance increased
+    - Negative effects duration/chance decreased
 - Soul and Wither Berry
-    - Positive effect duration increased
+    - Positive effect duration increased/chance
 
 ### Misc
 
 - While consuming drinks made from mobs you may hear their cries
+
+***
+
+**Composting Info**
+- Soul Berry - 30%
+- Wither Berry - 30%
+- Soul Berry Cookie - 85%
+- Rotten Flesh Cookie - 85%
+- Spider Eye Cookie - 85%
+
+**Villager and Wandering Trader Trades**
+- Wandering Trader
+    - 1 Emerald for 1 Soul Berry
+- Butcher (Level 3)
+    - 10 Soul Berries for 1 Emerald
+    - 10 Wither Berries for 2 Emeralds

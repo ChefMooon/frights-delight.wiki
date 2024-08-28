@@ -1,4 +1,13 @@
 ## V1.1.0
+This version will add/update some language files, as well as fix any bugs.
+
+Planning to add the following language files pending some updates
+
+ru_ru
+
+***
+
+## V1.1.0-beta-1
 
 This is a preview of upcoming changes, the changes are not final and may changed for release.
 
@@ -23,8 +32,13 @@ A Forge version will be released with this update.
         - denied_biomes: #minecraft:is_overworld
 - Configuration
 - Implemented Presence Footsteps Support with Built-in Resource Pack (must be enabled)
-- Food items now compostable
+- Some food items are now compostable
 - Villager and Wandering Trader Trades
+    - Wandering Trader
+        - 1 Emerald for 1 Soul Berry
+    - Butcher (Level 3)
+        - 10 Soul Berries for 1 Emerald
+        - 10 Wither Berries for 2 Emeralds
 - Recipe Viewer Integrations
     - Just Enough Items, Just Enough Effect Descriptions
     - EMI, EMIffect
@@ -42,38 +56,43 @@ A Forge version will be released with this update.
         - minecraft:sword_efficient, minecraft:mineable/axe, minecraft:fall_damage_resetting
     - Create: Craft’s and Additions
         - plant_foods
+- Added uk_ua translation (Thank you unroman!)
 
 ### Changed
 
 - Punch Bowl’s drops changed loot table (can be adjusted with datapacks)
 - Soul Berry Loot Table adjusted (more rare)
 - Effects Updated
-    - Overlay’s Added
-    - These are applied over the food bar while the effect is active
-    - overlays are meant to give priority to FD overlays
-        - Undead Hunger
-        - Fortified Mind
-        - Slimed
-        - Cobwebbed
-        - Infected
-        - Hysteria
-    - Slimed
+    - Overlay’s Added to all Effects
+        - These are applied over the food bar while the effect is active
+        - They can be individually enabled/disabled in the configuration
+        - Farmer’s Delight overlays will always display if present
+    - Undead Hunger
+        - Removed Zombie Reinforcement effect
+    - Slime Walk
         - New custom subtitle
-- Soul and Wither Berry Bush
-    - Using Bone Meal the bush can grow without required light level and growCondition
-    - Checks for growthCondition on place instead of first random tick
-    - Wither Berry bush will only display smoke if required brightness is met, previously only used the growthCondition
 - Effects, Effect durations, and the chance to be applied have been adjusted on most items. Now following a set of rules, detailed changes [here](https://github.com/ChefMooon/frights-delight/wiki/Item-Details).
+- Soul and Wither Berry Bush
+    - When using Bone Meal the light requirement is ignored, however the block requirement is still needed
+    - Checks for growCondition on place instead of first random tick
+    - Wither Berry bush will only display smoke if required brightness and growCondition are met, previously only used the growCondition
+- Updated zh_cn translation (Thank you QiuShui!)
+
+***
 
 ### Fixed
 
 - Cookies now consumed “fast” same as other cookies
+
+***
 
 ## V1.0.4
 
 ### Fixed:
 
 - Slime-Apple not finishing in cooking pot (Only [Deprecated] Farmer’s Delight Fabric)
+
+***
 
 ## V1.0.3
 
@@ -85,6 +104,7 @@ A Forge version will be released with this update.
 
 - Slime, Spider Eye, and Rotten Flesh soup recipe tags fixed
 
+***
 
 ## V1.0.2
 
