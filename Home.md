@@ -36,8 +36,9 @@ As of V1.1.0 Fright's Delight is compatible with the following versions of Minec
 
 | Language                | Status  | Version  | Credit            |
 | ----------------------- | ------- | -------- | ----------------- |
-| Chinese(Simplified)     | Done    | 1.0.2    | Qiu_Shui          |
-| Russian                 | Partial | 1.0.3    | Tkhakiro          |
+| zh_cn                   | Done    | 1.0.2    | Qiu_Shui          |
+| ru_ru                   | Partial | 1.0.3    | Tkhakiro          |
+| uk_ua                   | Partial | 1.1.0    | unroman           |
 
 ### Links
 

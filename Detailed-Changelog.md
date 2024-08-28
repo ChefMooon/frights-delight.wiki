@@ -51,6 +51,7 @@ A Forge version will be released with this update.
     - Punch Bowls
         - Servings
 - Food Item Tooltip Effect Chance added (configurable)
+    - Item's now show the chance the effect will be applied upon consumption
 - Added Fright’s Delight Items/Blocks tags
     - Minecraft
         - minecraft:sword_efficient, minecraft:mineable/axe, minecraft:fall_damage_resetting
@@ -71,7 +72,7 @@ A Forge version will be released with this update.
         - Removed Zombie Reinforcement effect
     - Slime Walk
         - New custom subtitle
-- Effects, Effect durations, and the chance to be applied have been adjusted on most items. Now following a set of rules, detailed changes [here](https://github.com/ChefMooon/frights-delight/wiki/Item-Details).
+- Effects, Effect durations, and the chance to be applied has been adjusted on most items. Now following a set of rules, detailed changes [here](https://github.com/ChefMooon/frights-delight/wiki/Item-Details).
 - Soul and Wither Berry Bush
     - When using Bone Meal the light requirement is ignored, however the block requirement is still needed
     - Checks for growCondition on place instead of first random tick
