@@ -1,12 +1,17 @@
-A Complete list of blocks can be found [here](https://github.com/ChefMooon/frights-delight/wiki/Current-Features)
+A Complete list of blocks can be found [here](https://github.com/ChefMooon/frights-delight/wiki/Current-Features#blocks)
 
-### Soul Berry Bush
+**Page Quick Links**  
+[Soul Berry Bush](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#soul-berry-bush)
+[Wither Berry Bush](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#wither-berry-bush)
+[Punch Bowls](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#punch-bowls)
+
+## Soul Berry Bush
 
 Soul Berry Bushes are rare plants that naturally spawn anywhere in the Nether, thriving on Soul Sand and Soul Soil, with the highest concentrations found in Soul Sand Valleys. The berries can also be found in Bastion chests scattered across the Nether. The bush can be planted on any block that provides soul speed(Soul Sand, Soul Soil). The Soul Berry Bush requires a source of “Soul Light”(Soul Fire, Soul Torch, Soul Lantern, Soul Campfire) within 5 blocks(1 Above/Below) and a light level of 9 or higher. Berries will shimmer if growing.
 
 When using Bone Meal the light requirement is ignored, however a source of "Soul Light" is still required within 5 blocks.
 
-### Wither Berry Bush
+## Wither Berry Bush
 
 The Wither Berry Bush can only be created from a fully grown Soul Berry Bush. To Turn a Soul Berry Bush Into a Wither Berry bush you must place a source of “Wither Essence”(Wither Rose, Wither Skeleton Skull) within 1 block(1 Above/Below) and a light level of 7 or below.
 
@@ -14,11 +19,11 @@ The Wither Berry Bush requires a source of Wither Essence within 1 block and a l
 
 When using Bone Meal the light requirement is ignored, however a source of "Wither Essence" is still required within 1 block.
 
-### **Punch Bowls**
+## Punch Bowls
 
 Punch Bowls are large versions of drinks you are able to place, providing multiple drink servings.
 
-**Usage**
+### Usage
 
 - Slime Apple Punch
 - Spider Eye Punch
@@ -30,7 +35,7 @@ The block must be placed to retrieve the servings. When placed, with a glass bot
 
 Each Punch Bowl provides 4 servings, when no servings are left the last drops of the contained liquid will remain. The block can be broken with a knife, servings will drop when broken.
 
-**Redstone**
+### Redstone
 
 This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 4 Servings = 8 Signal Strength.
 

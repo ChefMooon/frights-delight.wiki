@@ -1,8 +1,8 @@
-A Complete list of items can be found [here](https://github.com/ChefMooon/frights-delight/wiki/Current-Features)
+A Complete list of items can be found [here](https://github.com/ChefMooon/frights-delight/wiki/Current-Features#items)
 
-**NOTE:** This will be implemented in V1.1.0
+**NOTE:** Implemented in V1.1.0
 
-### General
+## General
 
 Each food item has the chance to apply at least 1 negative Effect. The chance to be applied and duration are effected by the ingredients in the recipe and the crafting/preperation method. The rules below explain how the chance and duration are effected by the ingredients.
 
@@ -25,20 +25,20 @@ Each food item has the chance to apply at least 1 negative Effect. The chance to
 - Soul and Wither Berry
     - Positive effect duration increased/chance
 
-### Misc
+## Misc
 
 - While consuming drinks made from mobs you may hear their cries
 
 ***
 
-**Composting Info**
+### Composting Info
 - Soul Berry - 30%
 - Wither Berry - 30%
 - Soul Berry Cookie - 85%
 - Rotten Flesh Cookie - 85%
 - Spider Eye Cookie - 85%
 
-**Villager and Wandering Trader Trades**
+### Villager and Wandering Trader Trades
 - Wandering Trader
     - 1 Emerald for 1 Soul Berry
 - Butcher (Level 3)

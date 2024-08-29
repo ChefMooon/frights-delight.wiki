@@ -1,3 +1,12 @@
+## Summary
+
+The concept behind this mod is to craft food and beverage items using materials obtained from hostile mobs, with each culinary creation aimed at achieving a balanced blend of elements, including horror, whimsy, and a Minecraft-inspired essence. Here are the current items and blocks:
+
+- 11 Food items
+- 5 Drinks items
+    - Punch bowl block for each
+- 8 Crate blocks
+
 ### Items
 ( [Details](https://github.com/ChefMooon/frights-delight/wiki/Item-Details) | [Recipe's](https://github.com/ChefMooon/frights-delight/wiki/Recipes) )
 

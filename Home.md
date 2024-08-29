@@ -2,6 +2,8 @@ Welcome to the Fright's Delight wiki!
 
 This wiki will serve as the main source of information for Fright's Delight. Here details will be provided about; Mod Mechanics, Configuration Options, and Contributing to the project. Please check back with each update as this wiki will be updated with each release.
 
+This mod was originaly created for the demodcontest 2023!
+
 **[Current Features](https://github.com/ChefMooon/frights-delight/wiki/Current-Features)**
 
 ### Planned Updates
@@ -27,7 +29,7 @@ As of V1.1.0 Fright's Delight is compatible with the following versions of Minec
 ### Integrations
 
 **Current**
-- Presence Footsteps, Supplementaries, Create
+- Presence Footsteps, Supplementaries, Create, Origins, Dehydration, WTHIT/WAILA, REI, Just Enough Items, Just Enough Effect Descriptions, EMI, EMIffect
 
 **Planned**
 - Eating Animations
