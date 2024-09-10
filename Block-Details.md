@@ -1,8 +1,8 @@
 A Complete list of blocks can be found [here](https://github.com/ChefMooon/frights-delight/wiki/Current-Features#blocks)
 
 **Page Quick Links**  
-[Soul Berry Bush](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#soul-berry-bush)
-[Wither Berry Bush](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#wither-berry-bush)
+[Soul Berry Bush](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#soul-berry-bush)   
+[Wither Berry Bush](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#wither-berry-bush)   
 [Punch Bowls](https://github.com/ChefMooon/frights-delight/wiki/Block-Details#punch-bowls)
 
 ## Soul Berry Bush
