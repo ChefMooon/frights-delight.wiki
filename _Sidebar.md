@@ -9,4 +9,5 @@
 > [Effect Details](https://github.com/ChefMooon/frights-delight/wiki/Effect-Details)<br>
 ### Other
 > [Recipes](https://github.com/ChefMooon/frights-delight/wiki/Recipes)<br>
+> [Misc Info](https://github.com/ChefMooon/frights-delight/wiki/Misc-Info)<br>
 > [Detailed Changelog](https://github.com/ChefMooon/frights-delight/wiki/Detailed-Changelog)
