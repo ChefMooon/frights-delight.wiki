@@ -1,5 +1,7 @@
 7 Status Effects add a psychological “horror” element to each dish. 5 harmful Status Effects help balance each dish to add minor inconveniences or non-intrusive psychological horror elements while still providing good quality food. 2 beneficial Status Effects help by giving immunity to certain effects. 
 
+The information about the duration and chance of effects from food is found in [Item Details](https://github.com/ChefMooon/frights-delight/wiki/Item-Details#general)
+
 ***
 
 ### Undead Hunger

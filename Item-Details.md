@@ -1,6 +1,7 @@
 A Complete list of items can be found [here](https://github.com/ChefMooon/frights-delight/wiki/Current-Features#items)
 
-**NOTE:** Implemented in V1.1.0
+## Bone Shard
+The Bone Shard is a throwable item that is used in the kebab recipe's. It is made by putting a Bone into a cutting board and using a Knife([recipe](github.com/ChefMooon/frights-delight/wiki/Recipes#ingredients)).
 
 ## General
 
@@ -9,7 +10,7 @@ Each food item has the chance to apply at least 1 negative Effect. The chance to
 **Chance**
 - Base 100% chance to apply negative effects
 - Crafting/Cooking reduces the chance to apply negative effects by 25%
-- Food on a stick reduces the chance to apply negative effects by 10%
+- Food on a Bone Shard reduces the chance to apply negative effects by 10%
 - Food on a plate reduces the chance to apply negative effects by 25%
 - Drinks reduce the chance to apply negative effects by 25%
 
@@ -24,3 +25,7 @@ Each food item has the chance to apply at least 1 negative Effect. The chance to
     - Negative effects duration/chance decreased
 - Soul and Wither Berry
     - Positive effect duration increased/chance
+- Bone Kebab
+    - Max effect duration 1min
+
+**NOTE:** General rules implemented in V1.1.0
