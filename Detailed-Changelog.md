@@ -1,4 +1,4 @@
-## V1.2.1
+## V1.2.2 (Planned)
 
 This version will add/update some language files, as well as fix any bugs.
 
@@ -6,6 +6,22 @@ Planning to update the following language files:
 - ru_ru  
 - uk_ua  
 - zh_cn
+
+***
+
+## V1.2.1
+
+Bug fix!
+
+### Changed
+
+- Minor ru_ru translation update
+
+### Fixed
+
+- Fix server crash on Soul Berry Bush Generation
+
+***
 
 ## V1.2.0
 Spooky season snuck up, and so did the new content!
