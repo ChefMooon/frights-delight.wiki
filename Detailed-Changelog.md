@@ -1,4 +1,4 @@
-## V1.2.2 (Planned)
+## V1.2.3 (Planned)
 
 This version will add/update some language files, as well as fix any bugs.
 
@@ -6,6 +6,40 @@ Planning to update the following language files:
 - ru_ru  
 - uk_ua  
 - zh_cn
+
+***
+
+## V1.2.2
+
+### 1.20.1 & 1.21.1
+
+Release for Minecraft 1.21.1!
+
+### Added
+
+- Punch Bowl Dispenser Interaction
+  - Punch can be added from a dispenser
+
+### Changed
+
+- Made more food items compostable
+  - Slime-Apple, Wither Berry Cookie, Slime-Apple Cookie, Slimeball Cookie, Cobweb Cookie, Ghast Tear Cookie
+- Origin's tags updated
+  - added to "meat"
+    - Slimeball Kebab, Slime-Apple Kebab, Slimeball Cookie, Slime-Apple Cookie, Slimeball Soup,
+      Slime-Apple Soup, Slime-Apple Cider
+  - added to "ignores_diet"
+    - Ghast Tear Kebab, Cobweb Kebab, Ghast Tear Cookie, Cobweb Cookie, Ghast Tear Soup, Cobweb Soup,
+      Ghast Tear Soup, Cobweb Punch
+- Soul Berries chance to spawn bastion chests adjusted
+
+### Fixed(1.21.1)
+
+- Cooking and Cutting recipes and recipe advancements have been moved to the correct folder
+  - This may cause players that update from 1.20.1 -> 1.21.1 to unlock the recipe advancements again
+
+### Fixed(1.20.1 - Forge Only)
+- Soul & Wither Berry Bushes can no longer be planted on dirt and farmland
 
 ***
 

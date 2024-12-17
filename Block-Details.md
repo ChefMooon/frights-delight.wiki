@@ -39,6 +39,8 @@ Each Punch Bowl provides 4 servings, when no servings are left the last drops of
 
 This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 4 Servings = 8 Signal Strength.
 
+A Dispenser can be used to add servings to a Punch Bowl.
+
 **Minor Mechanics**
 
 - Slime-Apple Punch gives of toxic particles
