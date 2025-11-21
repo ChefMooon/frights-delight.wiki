@@ -1,3 +1,8 @@
+This wiki is no longer updated.  
+You can find all the latest information about this Minecraft mod on **ChefMooon's Hub website:**  [Fright's Delight - Wiki](https://chefmooon.github.io/frightsdelight/wiki/1.21.1/home)
+
+***
+
 Welcome to the Fright's Delight wiki!
 
 This wiki will serve as the main source of information for Fright's Delight. Here details will be provided about; Mod Mechanics, Configuration Options, and Contributing to the project. Please check back with each update as this wiki will be updated with each release.
